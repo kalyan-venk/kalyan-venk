@@ -25,7 +25,7 @@ I'm now building Product Compass, a project that turns publicly reported softwar
 
 | Category | Skills |
 |---|---|
-| **Languages & Databases** | SQL, Python, PostgreSQL, PL/pgSQL |
+| **Languages & Databases** | Python, SQL, PostgreSQL |
 | **Data Engineering & Analytics** | Data Modeling, ETL, Data Pipelines, dbt, Snowflake, Pandas, NumPy |
 | **Data Quality & Evaluation** | Data Validation, Reconciliation, Automated Reporting, Model Evaluation, Benchmarking |
 | **Development & Delivery** | Git, Linux, AWS, FastAPI, Software Testing |
@@ -37,7 +37,7 @@ I'm now building Product Compass, a project that turns publicly reported softwar
 **sensen.ai | Software Engineer** · Jan 2023 - Aug 2024
 
 - Maintained shared SQL logic across 80+ client deployments, using reusable materialized views and PostgreSQL functions to turn production records into reporting datasets. Processed about 30,000 weekly vehicle observations into parking sessions, productivity reports and aggregated metrics.
-- Built and deployed 300+ automated data pipelines across 4 countries, turning production data into PDF, HTML, Excel and CSV reports for technical and non-technical users.
+- Built and deployed 300+ automated reporting pipelines across 4 countries, extracting production data with client-specific filters and generating PDF, HTML, Excel and CSV outputs. Worked with on-site stakeholders to understand requirements, validate results and verify each solution after deployment on client servers.
 - Automated an invoicing workflow that reduced manual work from more than 10 hours to about 2 hours per week.
 - Developed a production model evaluation framework adopted across 26 parking deployments. Connected missing vehicle entry or exit records to unbillable sessions, helping reduce unbillable parking events by approximately 5% and protect about $6,000 monthly per site.
 
