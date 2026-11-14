@@ -49,9 +49,7 @@ I'm now building Product Compass, a project that turns publicly reported softwar
 
 ## PROJECTS
 
-### Product Compass
-
-An ongoing project for investigating publicly reported AI-product problems. Its scope includes API ingestion, SQL and dbt transformations, Snowflake, dashboard reporting and spreadsheet comparisons of operational options.
+### [Product Compass: Data Pipelines and Analytics for AI Developer Tools](https://kalyanvenk.com/product-compass/)
 
 - Collects GitHub issues through a Python workflow with date filtering, pagination and request pacing. The first dataset contains 1,159 unique Codex reports from a 7-day period.
 - Loads issue records into PostgreSQL with repeatable inserts and updates, preserving source links, timestamps and labels while refreshing existing records without duplicates.
