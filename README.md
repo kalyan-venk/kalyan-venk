@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" alt="Kalyan Venkatesh - Data Engineering and Analytics" width="360" height="78">
+  <img src="assets/name-light.svg" alt="Kalyan Venkatesh - Software Engineer" width="360" height="78">
 </picture>
 
 <p align="center">
