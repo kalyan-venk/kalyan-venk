@@ -17,8 +17,6 @@ Hey! I'm Kalyan. I spent 2 years at sensen.ai working with SQL, Python and produ
 
 I maintained shared SQL logic across 80+ client deployments and built automated reporting pipelines. I also developed a model evaluation framework that became the company standard across 26 parking deployments.
 
-I'm now building Product Compass, a project that turns publicly reported software issues into reliable datasets for operational analysis.
-
 <br>
 
 ## SKILLS
@@ -48,12 +46,6 @@ I'm now building Product Compass, a project that turns publicly reported softwar
 <br>
 
 ## PROJECTS
-
-### [Product Compass: Data Pipelines and Analytics for AI Developer Tools](https://kalyanvenk.com/product-compass/)
-
-- Collects GitHub issues through a Python workflow with date filtering, pagination and request pacing. The first dataset contains 1,159 unique Codex reports from a 7-day period.
-- Loads issue records into PostgreSQL with repeatable inserts and updates, preserving source links, timestamps and labels while refreshing existing records without duplicates.
-- Reconciles all 14 mapped fields against the saved source data and summarizes reports by date, state and label to support investigation of product problems.
 
 ### [Graduate Research: Runtime Hallucination Monitoring in Multi-Agent LLM Systems](https://kalyanvenk.com/inference-reliability)
 
