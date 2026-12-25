@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" alt="Kalyan Venkatesh - Software Engineer" width="360" height="78">
+  <img src="assets/name-light.svg" alt="Kalyan Venkatesh - Data and Analysis" width="360" height="78">
 </picture>
 
 <p align="center">
@@ -13,9 +13,9 @@
 
 </div>
 
-Hey! I'm Kalyan. I spent 2 years at sensen.ai working with SQL, Python and production data. Much of my work started with a problem reported by an on-site stakeholder. I investigated the data, built the solution and stayed involved through deployment and verification.
+Hey! I'm Kalyan. I spent 2 years at sensen.ai, an AI parking-enforcement company, as the only data scientist for 80+ clients. Most of my work started with a client's question. I found the answer in the data, built the solution in SQL or Python and stayed with it through deployment.
 
-I maintained shared SQL logic across 80+ client deployments and built automated reporting pipelines. I also developed a model evaluation framework that became the company standard across 26 parking deployments.
+I built 300+ self-service data solutions there, and a model evaluation framework that became the company standard for parking.
 
 <br>
 
@@ -23,10 +23,10 @@ I maintained shared SQL logic across 80+ client deployments and built automated 
 
 | Category | Skills |
 |---|---|
-| **Languages & Databases** | Python, SQL, PostgreSQL |
-| **Data Engineering & Analytics** | Data Modeling, ETL, Data Pipelines, dbt, Snowflake, Pandas, NumPy |
-| **Data Quality & Evaluation** | Data Validation, Reconciliation, Automated Reporting, Model Evaluation, Benchmarking |
-| **Development & Delivery** | Git, Linux, AWS, FastAPI, Software Testing |
+| **Languages & Tools** | SQL, Python, PostgreSQL, Excel, Snowflake, Amazon RDS |
+| **Business Intelligence** | BIRT, Tableau, Dashboards, Data Visualization, KPI Reporting, Reporting Automation |
+| **Data Management** | pandas, dbt, Data Modeling, Data Quality, Data Validation, Query Optimization |
+| **Analysis** | A/B Testing, Statistical Analysis, Root Cause Analysis, Data Reconciliation, Ad Hoc Analysis |
 
 <br>
 
@@ -34,14 +34,18 @@ I maintained shared SQL logic across 80+ client deployments and built automated 
 
 **sensen.ai | Software Engineer** · Jan 2023 - Aug 2024
 
-- Maintained shared SQL logic across 80+ client deployments, using reusable materialized views and PostgreSQL functions to turn production records into reporting datasets. Processed about 30,000 weekly vehicle observations into parking sessions, productivity reports and aggregated metrics.
-- Built and deployed 300+ automated reporting pipelines across 4 countries, extracting production data with client-specific filters and generating PDF, HTML, Excel and CSV outputs. Worked with on-site stakeholders to understand requirements, validate results and verify each solution after deployment on client servers.
-- Automated an invoicing workflow that reduced manual work from more than 10 hours to about 2 hours per week.
-- Developed a production model evaluation framework adopted across 26 parking deployments. Connected missing vehicle entry or exit records to unbillable sessions, helping reduce unbillable parking events by approximately 5% and protect about $6,000 monthly per site.
+- Owned every data request across Sensen's 80+ clients as its sole data scientist, partnering with client stakeholders, product and engineering teams to translate business needs into 300+ self-service data solutions built with SQL and BIRT.
+- A/B tested parking pricing policies and built BI tools tracking occupancy, parking duration and customer visit frequency across ~14M annual parking sessions at ~65 sites, helping clients adjust pricing strategies to raise estimated monthly revenue at a typical site from $360K to $405K.
+- Built hourly data quality monitoring of license plate recognition models in Python and pandas, alerting stakeholders when accuracy fell below client thresholds and tracing each drop to its root cause, keeping 80+ clients within required accuracy 99%+ of the time.
+- Developed a model evaluation framework in PostgreSQL, using client-specific string matching to pair correct vehicle entry and exit records and flag missing ones, helping cut unbillable parking sessions by ~5% and protect ~$6K/month per site across 26 clients.
+- Built an event tracking system in PostgreSQL, tracing enforcement cases end-to-end with client-chosen filters, identifying manual review as the bottleneck and helping cut the share of cases older than 7 days from ~25% to ~10%.
+- Automated invoice preparation in SQL for 80+ clients, calculating violation counts and charges with client-chosen filters, cutting manual billing work from ~10 to ~2 hours per client every 2 weeks.
+- Scaled the SQL functions behind police ticketing from 15 to 150+ across 80+ clients, cutting average query time from ~1,500 to ~750 ms and built 250+ materialized views to speed up self-service BI reports.
 
 **sensen.ai | Software Engineer Intern** · Aug 2022 - Jan 2023
 
-- Built 8 ticket-generation APIs backed by PostgreSQL functions and automated an image-retention workflow in Python. The initial cleanup reclaimed 400+ GB while preserving readable evidence images and deferred server upgrades by 4–5 months.
+- Sped up on-the-spot ticketing for police officers by building 15 reusable PL/SQL functions that pulled citation details across tables from an event ID and tightening the joins and filters to cut query time from ~900 ms to 400–450 ms.
+- Built a parking permit validation tool tracing disputed citations to valid disability permits that arrived from different city data sources but were not yet entered in client databases, helping cut incorrect citations from ~8% to ~2% of all tickets during new-client rollouts.
 
 <br>
 
